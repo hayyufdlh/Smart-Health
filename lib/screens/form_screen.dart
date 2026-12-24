@@ -226,7 +226,7 @@ class _FormScreenState extends State<FormScreen> {
               const SizedBox(height: 16),
 
               DropdownButtonFormField<String>(
-                value: _jenisTerpilih,
+                initialValue: _jenisTerpilih,
                 decoration: const InputDecoration(
                   labelText: 'Jenis Kegiatan',
                   prefixIcon: Icon(Icons.category),
